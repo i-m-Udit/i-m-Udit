@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Udit 👋
 
-<!--
-**i-m-Udit/i-m-Udit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Science and Machine Learning enthusiast currently pursuing a Data Science course and building real projects on the side.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 What I'm focused on
+
+- Learning and applying Data Science and Machine Learning concepts
+- Building **Findea** — a trend discovery and AI build guide web app
+- Growing through projects, not just courses
+
+---
+
+### 🛠️ Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+---
+
+
+### 📈 Currently
+
+- 🎓 Pursuing a Data Science course
+- 🔨 Building Findea as a side project
+- 📚 Exploring ML algorithms and real-world applications
+
+---
+
+*"Build things. Break things. Learn."*
